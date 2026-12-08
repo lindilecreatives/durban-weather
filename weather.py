@@ -38,6 +38,6 @@ dr.text((540, 1260), "Find more at yourwebsite.com", font=ImageFont.truetype(R, 
 img.save("latest.png")
 
 caption = (f"☀️ Durban today: {sky}, high {hi}°C, low {lo}°C, {rain}% chance of rain, UV {uv}.\n"
-           f"{tip}\n\nPlan your day: yourwebsite.com\n\n"
+           f"{tip}\n\nPlan your day: exploredurban.co.za\n\n"
            "#Durban #ExploreDurban #KZN #DurbanWeather #SouthAfrica")
 open("caption.txt", "w", encoding="utf-8").write(caption)
