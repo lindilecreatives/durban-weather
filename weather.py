@@ -34,7 +34,7 @@ dr.text((540, 560), f"{hi}°C", font=ImageFont.truetype(B, 260), fill="white", a
 dr.text((540, 770), sky, font=ImageFont.truetype(B, 80), fill="#ffd166", anchor="mm")
 dr.text((540, 900), f"Low {lo}°C  |  Rain {rain}%  |  UV {uv}", font=ImageFont.truetype(R, 48), fill="white", anchor="mm")
 dr.text((540, 1100), tip, font=ImageFont.truetype(R, 40), fill="white", anchor="mm")
-dr.text((540, 1260), "Find more at yourwebsite.com", font=ImageFont.truetype(R, 36), fill="#cfeaf5", anchor="mm")
+dr.text((540, 1260), "Find more at exploredurban.co.za", font=ImageFont.truetype(R, 36), fill="#cfeaf5", anchor="mm")
 img.save("latest.png")
 
 caption = (f"☀️ Durban today: {sky}, high {hi}°C, low {lo}°C, {rain}% chance of rain, UV {uv}.\n"
