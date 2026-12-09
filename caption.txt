@@ -1,28 +1,6 @@
-import datetime
-day = datetime.datetime.now().weekday()
+☀️ Durban today: Rainy, high 28°C, low 24°C, 71% chance of rain, UV 8.
+Rain likely: try a museum, market or mall.
 
-spots = [
-    "Monday: start the week with a walk along the Golden Mile.",
-    "Tuesday: try a coffee spot in Florida Road or Morningside.",
-    "Wednesday: explore the Umhlanga Promenade.",
-    "Thursday: plan your weekend, there's plenty to see around Durban.",
-    "Friday: sunset drinks with a view? Durban delivers.",
-    "Saturday: markets, beaches and good food await.",
-    "Sunday: slow down with a picnic or a scenic drive.",
-]
+Plan your day: exploredurban.co.za
 
-emoji = "☀️" if "Clear" in sky else "⛅" if "cloud" in sky else "🌧️" if rain >= 50 else "🌤️"
-
-caption = (
-    f"{emoji} Durban today: {sky}\n"
-    f"🌡️ High {hi}°C | Low {lo}°C\n"
-    f"☔ Rain chance: {rain}%\n"
-    f"😎 UV index: {uv}\n\n"
-    f"{tip}\n"
-    f"{spots[day]}\n\n"
-    "📍 Find places to eat, stay and explore: link in bio\n"
-    "💬 Tag someone you'd go with!\n\n"
-    "#Durban #ExploreDurban #DurbanWeather #KZN #SouthAfrica "
-    "#VisitDurban #DurbanLife #DurbanBeaches #ThingsToDoInDurban"
-)
-open("caption.txt", "w", encoding="utf-8").write(caption)
+#Durban #ExploreDurban #KZN #DurbanWeather #SouthAfrica
